@@ -1,4 +1,4 @@
-# TravelApp — China / Hong Kong travel DIRECT routing
+e# TravelApp — China / Hong Kong travel DIRECT routing
 # Updated: 2026-11-22
 # Policy belongs on the calling RULE-SET line: DIRECT.
 # First-party portals plus attributable travel hosts in logs and screenshots.
@@ -42,9 +42,11 @@ DOMAIN-SUFFIX,turkishairlines.com
 # Singapore Airlines
 DOMAIN-SUFFIX,singaporeair.com
 # ANA
+DOMAIN-KEYWORD,ana
 DOMAIN-SUFFIX,ana.co.jp
-USER-AGENT,*inflightpana*
-DOMAIN-KEYWORD,ANA
+DOMAIN-SUFFIX,services.inflightpanasonic.aero
+USER-AGENT,*inflightpanasonic*
+
 # Lufthansa
 DOMAIN-SUFFIX,lufthansa.com
 # Delta

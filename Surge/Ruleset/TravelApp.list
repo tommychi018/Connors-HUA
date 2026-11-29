@@ -8,6 +8,8 @@
 # Hotels and loyalty
 # Marriott Bonvoy
 DOMAIN-SUFFIX,marriott.com
+DOMAIN,marriottintl
+DOMAIN,marriott
 # Hilton Honors
 DOMAIN-SUFFIX,hilton.com
 # ALL Accor
@@ -38,6 +40,7 @@ DOMAIN-SUFFIX,turkishairlines.com
 DOMAIN-SUFFIX,singaporeair.com
 # ANA
 DOMAIN-SUFFIX,ana.co.jp
+DOMAIN,inflightpanasonic.aero
 # Lufthansa
 DOMAIN-SUFFIX,lufthansa.com
 # Delta

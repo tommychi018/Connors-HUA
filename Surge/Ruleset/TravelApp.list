@@ -42,7 +42,6 @@ DOMAIN-SUFFIX,turkishairlines.com
 # Singapore Airlines
 DOMAIN-SUFFIX,singaporeair.com
 # ANA
-DOMAIN-KEYWORD,ana
 DOMAIN-SUFFIX,ana.co.jp
 DOMAIN-SUFFIX,services.inflightpanasonic.aero
 USER-AGENT,*inflightpanasonic*

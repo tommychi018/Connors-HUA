@@ -26,9 +26,6 @@ DOMAIN,www.americanexpress.com
 # Tripadvisor
 DOMAIN-SUFFIX,tripadvisor.com
 
-# Klook
-DOMAIN-SUFFIX,klook.com
-
 # Airbnb
 DOMAIN-SUFFIX,airbnb.com
 # Exact image host referenced by the official Airbnb portal.

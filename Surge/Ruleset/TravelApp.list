@@ -7,10 +7,12 @@
 
 # Hotels and loyalty
 # Marriott Bonvoy
+DOMAIN-KEYWORD,Marriott
 DOMAIN-SUFFIX,marriott.com
-USER-AGENT,marriottintl*
-USER-AGENT,marriott*
+USER-AGENT,*marriottintl*
+USER-AGENT,*marriott*
 # Hilton Honors
+DOMAIN-KEYWORD,hilton
 DOMAIN-SUFFIX,hilton.com
 # ALL Accor
 DOMAIN-SUFFIX,accor.com
@@ -20,6 +22,7 @@ DOMAIN-SUFFIX,shangri-la.com
 DOMAIN-SUFFIX,hyatt.com
 # IHG
 DOMAIN-SUFFIX,ihg.com
+DOMAIN-KEYWORD,ihg
 # GHA DISCOVERY
 DOMAIN-SUFFIX,ghadiscovery.com
 # Brilliant by Langham
@@ -40,7 +43,8 @@ DOMAIN-SUFFIX,turkishairlines.com
 DOMAIN-SUFFIX,singaporeair.com
 # ANA
 DOMAIN-SUFFIX,ana.co.jp
-USER-AGENT,inflightpana*
+USER-AGENT,*inflightpana*
+DOMAIN-KEYWORD,ANA
 # Lufthansa
 DOMAIN-SUFFIX,lufthansa.com
 # Delta

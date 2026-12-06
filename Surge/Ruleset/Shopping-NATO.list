@@ -1,0 +1,25 @@
+#[Ruleset Shopping-NATO]
+# Shopping-NATO | Created 2026-11-28
+# Caller policy: Region-NATO
+# No policy fields inside this external RULE-SET file.
+
+# Lava Rewards
+# Source: https://www.lavarewards.com.mt/
+DOMAIN-SUFFIX,lavarewards.com.mt
+
+# Welbee’s
+# Source: https://welbees.mt/
+DOMAIN-SUFFIX,welbees.mt
+
+# daves
+# Source: https://daves.com.mt/about
+DOMAIN-SUFFIX,daves.com.mt
+
+# Lidl Plus
+# Source: https://www.lidl.com.mt/static/assets/Terms-and-Conditions_Ver2-3-2173143.pdf
+DOMAIN-SUFFIX,lidl.com.mt
+DOMAIN-SUFFIX,lidl.mt
+
+# Greens Supermarket
+# Source: https://www.greens.com.mt/
+DOMAIN-SUFFIX,greens.com.mt

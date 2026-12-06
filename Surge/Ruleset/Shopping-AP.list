@@ -1,0 +1,24 @@
+#[Ruleset Shopping-AP]
+# Shopping-AP | Created 2026-11-28
+# Caller policy: Region-AP
+# No policy fields inside this external RULE-SET file.
+
+# Wellcome
+# Source: https://www.wellcome.com.hk/
+DOMAIN-SUFFIX,wellcome.com.hk
+
+# OK STAMP IT / Circle K HK
+# Source: https://www.circlek.hk/en/service
+DOMAIN-SUFFIX,circlek.hk
+
+# Watsons HK
+# Source: https://www.watsons.com.hk/en/delivery
+DOMAIN-SUFFIX,watsons.com.hk
+
+# HKTVmall
+# Source: https://www.hktvmall.com/
+DOMAIN-SUFFIX,hktvmall.com
+
+# Mannings HK
+# Source: https://www.mannings.com.hk/
+DOMAIN-SUFFIX,mannings.com.hk

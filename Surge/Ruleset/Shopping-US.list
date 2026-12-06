@@ -1,0 +1,40 @@
+#[Ruleset Shopping-US]
+# Shopping-US | Created 2026-11-28
+# Caller policy: Region-NA
+# No policy fields inside this external RULE-SET file.
+
+# Costco
+# Source: https://www.costco.com/
+DOMAIN-SUFFIX,costco.com
+DOMAIN-SUFFIX,costco-static.com
+DOMAIN,api.cc-costco.com
+
+# Best Buy
+# Source: https://www.bestbuy.com/
+DOMAIN-SUFFIX,bestbuy.com
+DOMAIN,pisces.bbystatic.com
+
+# Walmart
+# Source: https://www.walmart.com/
+DOMAIN-SUFFIX,walmart.com
+DOMAIN,i5.walmartimages.com
+
+# Capital One Shopping
+# Source: https://capitaloneshopping.com/help
+DOMAIN-SUFFIX,capitaloneshopping.com
+
+# Sprouts Farmers Market
+# Source: https://www.sprouts.com/
+DOMAIN-SUFFIX,sprouts.com
+
+# Zion Market
+# Source: https://zionmarket.com/
+DOMAIN-SUFFIX,zionmarket.com
+
+# H Mart
+# Source: https://www.hmart.com/
+DOMAIN-SUFFIX,hmart.com
+
+# 99 Ranch Market
+# Source: https://www.99ranch.com/
+DOMAIN-SUFFIX,99ranch.com

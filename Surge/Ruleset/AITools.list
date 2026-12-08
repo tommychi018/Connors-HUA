@@ -24,7 +24,7 @@
 # Cross-checked against BlackSSL_V1.conf (Nov 17 2026): all 48 AI rules there (Gemini, OpenAI, Anthropic, Meta AI, Perplexity, Mistral, Apple relay, livekit) were already covered; no rules added.
 # ==============================================================================
 
-[Ruleset AITools]
+[Rule]
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,agnes-ai.com
 DOMAIN-SUFFIX,ai.com

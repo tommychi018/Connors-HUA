@@ -1,30 +1,3 @@
-#!name=AITools
-#!desc=AI tools routing (Claude, ChatGPT, Gemini, NotebookLM, Meta AI/Muse, Copilot, Siri/Apple AI, and others) via the AITools policy group.
-#!category=AI
-
-# ==============================================================================
-# AITools module
-#
-# REQUIRES in the profile (a module cannot create these):
-#   1. [Proxy Group]   AITools = select, AppleIP, Region-NA
-#      Region-NA only: AppleIP's baseline must also be Region-NA (Baseline-AppleIP = select, Region-NA);
-#      Region-NATO is no longer a member of AITools (the Region-NATO group itself stays for other uses).
-#   2. [Ruleset AITools]  (may hold a few seed lines; this module merges into it)
-#   3. [Rule]  RULE-SET,AITools,AITools   (placed above the Apple News block)
-# Surge: modules may only use internal policies in [Rule], so the policy
-# assignment lives in the profile and the domain list lives here.
-# Merging into an inline [Ruleset] needs Surge iOS 5.23.0+ / Mac 6.10.0+.
-#
-# Deliberately not routed (shared with other apps / too broad):
-#   bing.com, bing.net, windows.net, facebook.com, fbcdn.net, IP-ASN 20473,
-#   gateway.icloud.com, gspe1-ssl.ls.apple.com (kept on AppleNews).
-# [Host] intentionally empty: these domains are resolved at the exit node.
-# [MITM] only carries exclusions, so other modules cannot decrypt AI traffic.
-# AITools_check script and panel live in the profiles ([Script]/[Panel]), loaded from GitHub raw URL; the module-defined local script showed "Invalid Local Resource" on iOS.
-# Cross-checked against BlackSSL_V1.conf (Nov 17 2026): all 48 AI rules there (Gemini, OpenAI, Anthropic, Meta AI, Perplexity, Mistral, Apple relay, livekit) were already covered; no rules added.
-# ==============================================================================
-
-[Rule]
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,agnes-ai.com
 DOMAIN-SUFFIX,ai.com
@@ -444,7 +417,3 @@ IP-CIDR,160.79.104.0/23,no-resolve
 IP-CIDR,24.199.123.28/32,no-resolve
 IP-CIDR,64.23.132.171/32,no-resolve
 IP-CIDR6,2607:6bc0::/48,no-resolve
-
-
-[MITM]
-hostname = %APPEND% -*.anthropic.com, -*.claude.ai, -*.claude.com, -*.openai.com, -*.chatgpt.com, -*.oaistatic.com, -*.oaiusercontent.com, -gemini.google.com, -notebooklm.google.com, -*.generativelanguage.googleapis.com, -*.meta.ai, -*.githubcopilot.com

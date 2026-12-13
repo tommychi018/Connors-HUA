@@ -63,3 +63,4 @@ DOMAIN,analyticsreporting.googleapis.com
 DOMAIN-SUFFIX,googleapis.cn
 DOMAIN-SUFFIX,gmail.com
 DOMAIN-SUFFIX,apkpure.com
+URL-REGEX,https://www\.google\.com/.*continue=https://gemini\.google\.com.+

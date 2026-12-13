@@ -417,3 +417,9 @@ IP-CIDR,160.79.104.0/23,no-resolve
 IP-CIDR,24.199.123.28/32,no-resolve
 IP-CIDR,64.23.132.171/32,no-resolve
 IP-CIDR6,2607:6bc0::/48,no-resolve
+DOMAIN,api.github.com
+DOMAIN,api.jetbrains.ai
+DOMAIN,api.gmi-serving.com
+DOMAIN,server.codeium.com
+DOMAIN,server.self-serve.windsurf.com
+URL-REGEX,https://www\.google\.com/.*continue=https://gemini\.google\.com.+
